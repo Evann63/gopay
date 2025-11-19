@@ -1,0 +1,42 @@
+.container {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 10px 50px;
+  text-align: center;
+  max-width: 1200px;
+  margin: 50px auto;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.233);
+}
+
+.container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.container p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  color: #00000096;
+}
+
+.logoWrapper {
+  margin-bottom: 30px;
+}
+
+.cta {
+  background: #473fe6; /* biru ungu */
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  background: #6b61da;
+}

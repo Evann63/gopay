@@ -1,0 +1,45 @@
+.container {
+  position: relative;
+  width: 100%;
+  min-height: 350px;
+  border-radius: 28px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 50px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+
+  background: #00ff66 url("/images/gopaycontainer3.png") no-repeat right center;
+  background-size: cover; /* biar sesuai gambar asli */
+}
+
+.textSection {
+  max-width: 45%;
+  color: black;
+}
+
+.textSection h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.textSection p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.button {
+  background-color: #473fe6;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.button:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,39 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 500px; /* bisa diatur sesuai gambar */
+  overflow: hidden;
+  border-radius: 20px;
+  margin: 20px auto;
+  max-width: 1200px;
+}
+
+.hero img {
+  object-fit: cover;
+}
+
+.content {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+  color: white;
+  max-width: 500px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
